@@ -1,0 +1,7 @@
+# Ignore node modules and local envs
+DVDB/node_modules/
+DVDB/.env
+DVDB/.idea/
+DVDB_FE/client/node_modules/
+DVDB_FE/.idea/
+*.log
