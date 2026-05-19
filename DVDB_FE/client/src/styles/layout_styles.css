@@ -1,0 +1,89 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.header {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    height: auto;
+}
+
+.header-logo {
+    width: 100px;
+    height: 100px;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+}
+
+.header-left h1 {
+    margin-left: 10px;
+}
+
+.header-nav {
+    align-items: center;
+}
+
+.header-nav ul {
+    list-style: none;
+    display: flex;
+    padding-inline-start: 20px;
+    padding-inline-end: 20px;
+    gap: 20px;
+}
+
+.header-nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.header-account {
+    display: flex;
+    gap: 10px;
+    padding-right: 10px;
+}
+
+.login-btn, .sign-up-btn {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.sign-up-btn {
+    background-color: #28a745;
+}
+
+button {
+    border-radius: 8px;
+    border: 1px solid transparent;
+    padding: 0.6em 1.2em;
+    font-size: 1em;
+    font-weight: 500;
+    font-family: inherit;
+    background-color: #1a1a1a;
+    cursor: pointer;
+    transition: border-color 0.25s;
+}
+button:hover {
+    border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+    outline: 4px auto -webkit-focus-ring-color;
+}

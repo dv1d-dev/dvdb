@@ -1,0 +1,33 @@
+.settings-tab {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.settings-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    width: 100%;
+}
+
+.settings-form label {
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+}
+
+.settings-form input {
+    padding: 8px;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.settings-message {
+    margin-top: 10px;
+    font-size: 14px;
+    color: green;
+}

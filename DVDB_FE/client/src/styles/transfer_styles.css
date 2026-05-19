@@ -1,0 +1,107 @@
+.wallets-list {
+    display: flex;
+    width: 50%;
+    margin: 0 auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.wallets-list button {
+    background-color: #547780;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    display: flex;
+    margin: 20px auto 0;
+}
+
+.wallets-list button.checked {
+    background-color: #112C33;
+    color: #fff;
+}
+
+.operations-section {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.transfer-section {
+    margin-top: 20px;
+    background: linear-gradient(180deg, #92d0df, transparent);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.35);
+}
+
+.buttons {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+}
+
+.transfer-form button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+
+.confirmation-dialog {
+    margin-top: 10px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    background-color: #f9f9f9;
+}
+
+.confirmation-dialog button {
+    background-color: #547780;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    margin: 5px;
+}
+.confirmation-dialog button:hover {
+    background-color: rgba(84, 119, 128, 0.82);
+}
+
+.notifications-section {
+    margin-top: 20px;
+}
+
+.notification-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    background-color: #fff;
+}
+.notification-item button {
+    background-color: #547780;
+    color: #fff;
+}
+
+.notification-date {
+    color: #888;
+}
+
+.notification-description {
+    width: 65%;
+}
+
+.transfer-form label {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+}

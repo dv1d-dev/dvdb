@@ -1,0 +1,243 @@
+/* account_styles.css */
+
+body {
+    background: #98d8e9;
+}
+
+main {
+    height: auto;
+}
+
+.account-page {
+    font-family: Verdana, sans-serif;
+    color: #333;
+    height: auto;
+}
+
+.dashboard {
+    height: fit-content;
+    display: flex;
+    flex-direction: row;
+}
+
+.account-header {
+    background-color: #000;
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+}
+
+.header-logo {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+}
+
+.account-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.account-nav button {
+    background: none;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.account-nav button.active {
+    font-weight: bold;
+    border-bottom: 2px solid #fff;
+}
+
+.loading-animation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 1.5rem;
+    color: #555;
+}
+
+.user-menu {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-name {
+    font-weight: bold;
+}
+
+.logout-btn {
+    background-color: #dc3545;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.account-main {
+    padding: 20px;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.6);
+}
+
+.welcome-section {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.accounts-overview {
+    margin-bottom: 30px;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    float: left;
+}
+
+.accounts-grid {
+    display: flex;
+    gap: 20px;
+    max-width: inherit;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.account-card {
+    background: linear-gradient(180deg, #ffffff, #d5ffff);
+    border: 1px solid #ddd;
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+    border-radius: 8px;
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.35);
+}
+
+.account-card:hover {
+    transform: scale(110%);
+}
+
+.account-name {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.account-id {
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.account-balance {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.transactions-section {
+    display: flex;
+    width: 50%;
+    margin-bottom: 30px;
+    flex-direction: column;
+    float: left;
+}
+
+.transactions-list {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    gap: 10px;
+}
+
+.no-transactions {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.71), transparent);
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    height: 50%;
+}
+
+.transaction-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.transaction-date {
+    color: #888;
+}
+
+.transaction-description {
+    flex-grow: 1;
+}
+
+.transaction-amount {
+    font-weight: bold;
+}
+
+.transaction-amount.debit {
+    color: #dc3545;
+}
+
+.transaction-amount.credit {
+    color: #28a745;
+}
+
+.view-all-btn {
+    background-color: rgba(79, 93, 106, 0.56);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    display: block;
+    margin: 20px auto 0;
+}
+
+.view-all-btn:hover {
+    background-color: rgba(79, 93, 106, 0.4);
+}
+
+.quick-actions {
+    text-align: center;
+}
+
+.actions-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.action-btn {
+    background-color: #112C33;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    display: block;
+    margin: 20px auto 0;
+}
